@@ -145,3 +145,7 @@ pixellab_web/
 ---
 
 **ملاحظة**: هذا المشروع قيد التطوير النشط. قد تتغير الميزات والواجهات.
+
+---
+
+Built by [Egytronic](https://egytronic.pages.dev/) — Youssef Khamis Ibrahim
