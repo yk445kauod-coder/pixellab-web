@@ -37,7 +37,7 @@
 
 ### 1. استنساخ المشروع
 ```bash
-git clone https://github.com/yourusername/pixellab_web.git
+git clone https://github.com/yk445kauod-coder/pixellab-web.git
 cd pixellab_web
 ```
 
