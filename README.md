@@ -1,5 +1,7 @@
 # Pixellab Web - محرر الرسومات
 
+<p align="center"><img src="brand/banner.svg" alt="pixellab web - a browser pixel-art editor" width="100%"></p>
+
 تطبيق ويب قوي وسهل الاستخدام لتصميم الرسومات والصور، مستوحى من تطبيق Pixellab Plus. يوفر مجموعة شاملة من الأدوات لإنشاء تصاميم احترافية مباشرة من متصفحك.
 
 ## المميزات الرئيسية

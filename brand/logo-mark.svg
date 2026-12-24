@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="pixellab web">
+  <rect width="128" height="128" rx="26" fill="#0b0f14"/>
+  <g fill="#a3e635">
+      <rect x="28" y="28" width="30" height="30"/>
+      <rect x="62" y="28" width="30" height="30" opacity="0.55"/>
+      <rect x="28" y="62" width="30" height="30" opacity="0.55"/>
+    </g>
+    <rect x="62" y="62" width="30" height="30" fill="#d9f99d"/>
+</svg>
