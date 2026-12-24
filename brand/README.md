@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-Four pixels where one is solid: art at the resolution of a favicon.
+Lettermark `PX`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 
